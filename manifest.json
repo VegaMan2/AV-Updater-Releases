@@ -1,6 +1,6 @@
 {
   "FormatVersion": 1,
-  "PublishedUtc": "2026-12-25T00:54:56.3428219Z",
+  "PublishedUtc": "2026-12-25T01:30:31.6129679Z",
   "Components": [
     {
       "Id": "QSys",
@@ -319,16 +319,16 @@
     },
     {
       "Id": "AVUpdater",
-      "Version": "1.12",
-      "Package": "AVUpdater/1.12/AVUpdater-1.12.zip",
-      "Sha256": "67ee14e2c32a45432e0a0e05f197d64c99b38638b5fc826ca042bcfeee668b69",
-      "Size": 135942,
+      "Version": "1.13",
+      "Package": "AVUpdater/1.13/AVUpdater-1.13.zip",
+      "Sha256": "8d84883aafc3243d22cbe9ba9528897a5d77d63cbb290254a4b70dc456e9d426",
+      "Size": 136093,
       "RequiresReinstall": false,
-      "Notes": "Each manufacturer tab now shows when a newer version has been downloaded than the one installed on this PC (Q-Sys, Biamp, Crestron, Extron).",
+      "Notes": "What's new in 1.13:\r\n- The Q-Sys, Biamp, Crestron and Extron tabs show when a newer version has been downloaded than the one installed on this PC.\r\n- This window now lists what changed.\r\n- Removed the \"Undo last update\" button from the Q-Sys and Biamp tabs. All buttons now fit on the Q-Sys tab.",
       "Files": [
         {
           "Path": "AVUpdater.exe",
-          "Sha256": "00d3b25e1a6b3609b3f3f05d1f2eab91e6ee5e85120bd4c661a18cb497febb15"
+          "Sha256": "614d3ba10117dad9076fe4b68bba000414281915f7f3c522662a9aa4b116803d"
         },
         {
           "Path": "feed.json",
