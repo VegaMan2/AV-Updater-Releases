@@ -1,6 +1,6 @@
 {
   "FormatVersion": 1,
-  "PublishedUtc": "2026-11-15T21:46:16.5168241Z",
+  "PublishedUtc": "2026-12-25T00:54:56.3428219Z",
   "Components": [
     {
       "Id": "QSys",
@@ -319,16 +319,16 @@
     },
     {
       "Id": "AVUpdater",
-      "Version": "1.11",
-      "Package": "AVUpdater/1.11/AVUpdater-1.11.zip",
-      "Sha256": "c7497610766dfc1013c296815ede454a6b81e38f582378e0091b7aad04c575a2",
-      "Size": 131309,
+      "Version": "1.12",
+      "Package": "AVUpdater/1.12/AVUpdater-1.12.zip",
+      "Sha256": "67ee14e2c32a45432e0a0e05f197d64c99b38638b5fc826ca042bcfeee668b69",
+      "Size": 135942,
       "RequiresReinstall": false,
-      "Notes": "Error reports now go straight to the developer over the internet instead of a shared folder. Reports carry more detail for fixing problems, with personal names and paths removed. Updaters: Q-Sys 1.05, others 1.04.",
+      "Notes": "Each manufacturer tab now shows when a newer version has been downloaded than the one installed on this PC (Q-Sys, Biamp, Crestron, Extron).",
       "Files": [
         {
           "Path": "AVUpdater.exe",
-          "Sha256": "b81897ab07a399a1a19bb22b5b58f3bc1356343b005b67eeb79749f01d332182"
+          "Sha256": "00d3b25e1a6b3609b3f3f05d1f2eab91e6ee5e85120bd4c661a18cb497febb15"
         },
         {
           "Path": "feed.json",
